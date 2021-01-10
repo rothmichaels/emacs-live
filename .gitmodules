@@ -176,3 +176,18 @@
 [submodule "packs/dev/clojure-pack/vendor/submodules/jump.el"]
 	path = packs/dev/clojure-pack/vendor/submodules/jump.el
 	url = git://github.com/eschulte/jump.el.git
+[submodule "packs/dev/git-pack/vendor/submodules/magit-popup"]
+	path = packs/dev/git-pack/vendor/submodules/magit-popup
+	url = https://github.com/magit/magit-popup.git
+[submodule "packs/dev/git-pack/vendor/submodules/ghub"]
+	path = packs/dev/git-pack/vendor/submodules/ghub
+	url = https://github.com/magit/ghub.git
+[submodule "packs/dev/git-pack/vendor/submodules/graphql"]
+	path = packs/dev/git-pack/vendor/submodules/graphql
+	url = https://github.com/vermiculus/graphql.el.git
+[submodule "packs/dev/git-pack/vendor/submodules/treepy"]
+	path = packs/dev/git-pack/vendor/submodules/treepy
+	url = https://github.com/volrath/treepy.el.git
+[submodule "packs/dev/git-pack/vendor/submodules/transient"]
+	path = packs/dev/git-pack/vendor/submodules/transient
+	url = https://github.com/magit/transient.git
