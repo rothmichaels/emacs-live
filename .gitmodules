@@ -191,3 +191,6 @@
 [submodule "packs/dev/git-pack/vendor/submodules/transient"]
 	path = packs/dev/git-pack/vendor/submodules/transient
 	url = https://github.com/magit/transient.git
+[submodule "packs/dev/power-pack/vendor/submodules/marshal.el"]
+	path = packs/dev/power-pack/vendor/submodules/marshal.el
+	url = https://github.com/sigma/marshal.el.git
